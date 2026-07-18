@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f4ec;
+  --color-ink: #141210;
+  --color-signal: #e8590c;
+  --font-mono: ui-monospace, "SF Mono", "Menlo", "Consolas", monospace;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
